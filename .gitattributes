@@ -1,0 +1,2 @@
+CodeLitePortable/App/CodeLite/bin/libLLVM-21.dll filter=lfs diff=lfs merge=lfs -text
+CodeLitePortable/App/CodeLite/bin/libclang-cpp.dll filter=lfs diff=lfs merge=lfs -text
