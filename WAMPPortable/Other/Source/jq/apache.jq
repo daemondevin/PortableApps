@@ -1,0 +1,1 @@
+first(inputs | capture("(?<p>/download/VS[0-9]+/binaries/httpd-(?<v>2\\.4\\.[0-9]+)-(?<b>[0-9]+)-Win64-VS[0-9]+\\.zip)")) | "\(.v).\(.b)|https://www.apachelounge.com\(.p)|https://www.apachelounge.com\(.p).txt"

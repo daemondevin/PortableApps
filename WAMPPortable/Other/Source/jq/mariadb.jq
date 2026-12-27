@@ -1,0 +1,1 @@
+first(.. | objects | select((.file_name? // "") | test("^mariadb-[0-9]+\\.[0-9]+\\.[0-9]+-winx64\\.zip$")) | select((.file_download_url // "") | test("^https?://[A-Za-z0-9._/-]+$")) | select((.checksum.sha256sum // "") | test("^[0-9a-fA-F]{64}$"))) | "\(.file_name | split("-")[1])|\(.file_download_url | sub("^http:"; "https:"))|\(.checksum.sha256sum)"

@@ -1,0 +1,1 @@
+($b | gsub("\\."; "\\.")) as $re | first(inputs | capture("^(?<h>[0-9a-fA-F]{64}) [ *](?<f>php-(?<v>" + $re + "\\.[0-9]+)-Win32-vs[0-9]+-x64\\.zip)\\s*$")) | "\(.v)|https://downloads.php.net/~windows/releases/\(.f)|\(.h)"

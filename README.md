@@ -52,6 +52,7 @@ What's here so far.
 | RipX DAW Portable | Launcher only | |
 | Tabby Portable | Launcher only | |
 | VLC Portable | Launcher only | |
+| WAMP Portable | Launcher only | |
 | WeBuilder Portable | Launcher only | |
 | WinRAR Portable | Launcher only | |
 
